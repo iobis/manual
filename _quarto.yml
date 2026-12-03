@@ -22,6 +22,15 @@ website:
       text: Tutorials
     - href: notebooks.qmd
       text: Notebooks
+    # Built separately from iobis/obis_edna_slides by scripts/add-slides.sh
+    - text: Slides
+      menu:
+        - href: "/slides/index.html"
+          text: Slide Home
+        - href: "/slides/index-dwc.html"
+          text: DwC Training
+        - href: "/slides/index-dna.html"
+          text: DNA Training
     - href: "https://obis.org/"
       text: "Back to OBIS"
   repo-url:  https://github.com/iobis/manual
