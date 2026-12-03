@@ -2,6 +2,12 @@ on:
   push:
     branches:
       - master
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1"
+  # Sent by iobis/obis_edna_slides when its slides change, so they are republished here. Token still needs to be set up
+  repository_dispatch:
+    types: [slides-updated]
 
 name: render-quarto-site
 
@@ -50,7 +56,12 @@ jobs:
       - name: Render Quarto PDF Profile
         run: quarto render --profile book --to pdf --no-clean
 
-      # 8. Deploy the completely compiled /docs directory (containing HTML + PDF) to gh-pages
+      # 8. Build the training slides (iobis/obis_edna_slides) into docs/slides/.
+      #    Runs after both renders so they cannot clear it.
+      - name: Build and add training slides
+        run: bash scripts/add-slides.sh
+
+      # 9. Deploy the completely compiled /docs directory (containing HTML + PDF) to gh-pages
       - name: Deploy to gh-pages
         uses: peaceiris/actions-gh-pages@v4
         with:
