@@ -104,11 +104,11 @@
 
 #### Vocabulary
 
-- [How do I map Measurement or Fact terms in OBIS with preferred BODC vocabulary?](vocabulary.llms.md#map-emof-measurement-identifiers-to-preferred-bodc-vocabulary)
-- [I can’t find a suitable vocabulary, what do I do? How do I request a new vocabulary term?](vocabulary.llms.md#requesting-new-vocabulary-terms)
+- [How do I map Measurement or Fact terms in OBIS with preferred BODC vocabulary?](vocabulary.llms.md#map-emof-measurement-identifiers-to-preferred-vocabulary)
+- [I can’t find a suitable vocabulary, what do I do? How do I request a new vocabulary term?](vocabulary.llms.md#request-new-vocabulary-terms)
 - Should I use taxon-specific P01 codes to populate for measurementTypeID? e.g. http://vocab.nerc.ac.uk/collection/P01/current/A15985A1
   No. You should never use taxon-specific P01 codes. This is because the taxa are already identified in the Occurrence table, in the fields `scientificName` and `scientificNameID`.
-- [How should I match raw data fields with Darwin Core terminology?](vocabulary.llms.md#map-data-fields-to-darwin-core)
+- [How should I match raw data fields with Darwin Core terminology?](data_map.llms.md#map-data-fields-to-darwin-core)
 
 #### Taxonomy
 
@@ -156,7 +156,7 @@
 - What do I do when I am uncertain about the:
   - [Temporal range of a dataset OR eventDate](common_qc.llms.md#uncertain-temporal-range)
   - [Geospatial location](common_qc.llms.md#uncertain-geolocation)
-  - [Taxonomic identification](common_qc.llms.md#uncertain-taxonomic-information)
+  - [Taxonomic identification](common_qc.llms.md#low-confidence-taxonomic-identification)
   - [Individual count](common_qc.llms.md#individualcount)
 - [What do I do with freshwater species that are part of my marine dataset?](common_qc.llms.md#non-marine-species)
 
@@ -169,7 +169,7 @@
 - [How do I use the IPT?](ipt.llms.md#create-your-resource-on-the-ipt)
 - [Are there instructions for IPT administrators?](ipt_admin.llms.md)
 - [How do I add DOI to my dataset?](data_sharing.llms.md#adding-a-doi-to-datasets)
-- [How do I publish to both GBIF and OBIS?](data_sharing.llms.md#simultaneous-publishing-to-gbif)
+- [How do I publish to both GBIF and OBIS?](data_sharing.llms.md#publish-obis-data-to-gbif)
 - [How do I update my already published dataset?](data_sharing.llms.md#update-your-data-in-obis)
 
 #### Accessing data in OBIS

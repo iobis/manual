@@ -21,8 +21,8 @@
 - [DNA derived data](dna_data.llms.md)
   - [eDNA data from Monterey Bay, California](dna_data.llms.md#edna-data-from-monterey-bay-california)
   - [16S rRNA gene metabarcoding data of Pico- to Mesoplankton](dna_data#s-rrna-gene-metabarcoding-data-of-pico--to-mesoplankton)
-- [Acoustic, imaging, or other multimedia data](other_data_types.llms.md#multimedia-data)
-- [Tracking data](other_data_types.llms.md#tracking-data.llms.md)
+- [Acoustic, imaging, or other multimedia data](other_data_types.llms.md#multimedia-data-acoustic-imaging)
+- [Tracking data](other_data_types.llms.md#tracking-data)
 - [Habitat](other_data_types.llms.md#habitat-data)
 
 #### Fish abundance and distribution
@@ -78,7 +78,7 @@ Finally, we create the eMoF table. Although the percent cover was recorded in th
 
 #### Macroalgae canopy cover and composition
 
-In this section we will encode a fictional macroalgal survey dataset (Figure 9.1) into Darwin Core using the ENV-DATA approach, i.e. using an Event core with an Occurrence extension and an extendedMeasurementOrFact extension.
+In this section we will encode a fictional macroalgal survey dataset ([Figure 1](#fig-macroal)) into Darwin Core using the ENV-DATA approach, i.e. using an Event core with an Occurrence extension and an extendedMeasurementOrFact extension.
 
 ![](images/dwca_macroalgae_survey.png)
 
